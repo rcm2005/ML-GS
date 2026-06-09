@@ -1,0 +1,126 @@
+{
+  "dataset": {
+    "linhas": 1500,
+    "colunas": 24,
+    "fonte": "Dataset sintetico criado com apoio de IA generativa e seed fixa em Python."
+  },
+  "melhor_modelo": "RandomForest",
+  "metricas": [
+    {
+      "modelo": "RandomForest",
+      "acuracia": 0.8106666666666666,
+      "f1_macro": 0.8094286187037304,
+      "precisao_macro": 0.8089984591679507,
+      "recall_macro": 0.8106666666666666
+    },
+    {
+      "modelo": "MLPClassifier",
+      "acuracia": 0.8053333333333333,
+      "f1_macro": 0.8043686714534982,
+      "precisao_macro": 0.8044999612657396,
+      "recall_macro": 0.8053333333333333
+    },
+    {
+      "modelo": "XGBClassifier",
+      "acuracia": 0.7946666666666666,
+      "f1_macro": 0.7937697217441193,
+      "precisao_macro": 0.7933760157596651,
+      "recall_macro": 0.7946666666666666
+    }
+  ],
+  "classification_report": {
+    "Baixo": {
+      "precision": 0.8181818181818182,
+      "recall": 0.864,
+      "f1-score": 0.8404669260700389,
+      "support": 125.0
+    },
+    "Medio": {
+      "precision": 0.7288135593220338,
+      "recall": 0.688,
+      "f1-score": 0.7078189300411523,
+      "support": 125.0
+    },
+    "Alto": {
+      "precision": 0.88,
+      "recall": 0.88,
+      "f1-score": 0.88,
+      "support": 125.0
+    },
+    "accuracy": 0.8106666666666666,
+    "macro avg": {
+      "precision": 0.8089984591679507,
+      "recall": 0.8106666666666666,
+      "f1-score": 0.8094286187037304,
+      "support": 375.0
+    },
+    "weighted avg": {
+      "precision": 0.8089984591679507,
+      "recall": 0.8106666666666666,
+      "f1-score": 0.8094286187037304,
+      "support": 375.0
+    }
+  },
+  "shap": {
+    "modelo_interpretado": "RandomForestClassifier",
+    "classe_interpretada": "Alto",
+    "features_selecionadas": [
+      "lancamentos_ano",
+      "satelites_operados",
+      "orcamento_publico_espacial_bilhoes_usd",
+      "investimento_privado_bilhoes_usd",
+      "pib_bilhoes_usd",
+      "penetracao_banda_larga_pct",
+      "score_regulatorio",
+      "score_mercado_downstream",
+      "demanda_defesa_score",
+      "intensidade_investimento_privado",
+      "satelites_por_lancamento",
+      "prontidao_mercado"
+    ],
+    "top_shap": [
+      {
+        "feature": "satelites_operados",
+        "mean_abs_shap_alto": 0.11466547910675168
+      },
+      {
+        "feature": "investimento_privado_bilhoes_usd",
+        "mean_abs_shap_alto": 0.11169106382575152
+      },
+      {
+        "feature": "orcamento_publico_espacial_bilhoes_usd",
+        "mean_abs_shap_alto": 0.07310257746042433
+      },
+      {
+        "feature": "lancamentos_ano",
+        "mean_abs_shap_alto": 0.06761412608930281
+      },
+      {
+        "feature": "pib_bilhoes_usd",
+        "mean_abs_shap_alto": 0.027292474056953023
+      },
+      {
+        "feature": "prontidao_mercado",
+        "mean_abs_shap_alto": 0.024518093475236934
+      },
+      {
+        "feature": "intensidade_investimento_privado",
+        "mean_abs_shap_alto": 0.01575554321005961
+      },
+      {
+        "feature": "score_regulatorio",
+        "mean_abs_shap_alto": 0.015629909712837613
+      },
+      {
+        "feature": "demanda_defesa_score",
+        "mean_abs_shap_alto": 0.015305840937918749
+      },
+      {
+        "feature": "satelites_por_lancamento",
+        "mean_abs_shap_alto": 0.011470832417324094
+      }
+    ],
+    "background_rows": 1125,
+    "sample_rows": 300
+  }
+}
