@@ -1,3 +1,12 @@
+---
+title: ML-GS Economia Espacial
+sdk: gradio
+sdk_version: 6.5.1
+app_file: app.py
+python_version: 3.11
+short_description: Classificador de potencial da economia espacial com IA/ML e SHAP.
+---
+
 # Pipeline de IA/ML para Economia Espacial
 
 **GS - Generative AI for Engineering**
@@ -149,6 +158,12 @@ Instalacao:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Para executar o notebook localmente, instale tambem as dependencias de desenvolvimento:
+
+```bash
+pip install -r requirements-dev.txt
 ```
 
 Executar pipeline completo:
