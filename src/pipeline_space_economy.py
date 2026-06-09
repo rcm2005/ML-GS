@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from functools import partial
 from pathlib import Path
 
 import joblib
@@ -27,6 +28,7 @@ from xgboost import XGBClassifier
 
 
 RANDOM_STATE = 42
+MUTUAL_INFO_FIXED = partial(mutual_info_classif, random_state=RANDOM_STATE)
 CLASS_NAMES = ["Baixo", "Medio", "Alto"]
 TARGET_COL = "potencial_economia_espacial"
 
@@ -221,7 +223,7 @@ def prepare_xy(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
 
 
 def build_models() -> dict[str, Pipeline]:
-    selector = SelectKBest(score_func=mutual_info_classif, k=12)
+    selector = SelectKBest(score_func=MUTUAL_INFO_FIXED, k=12)
     return {
         "RandomForest": Pipeline(
             steps=[
@@ -242,7 +244,7 @@ def build_models() -> dict[str, Pipeline]:
         "MLPClassifier": Pipeline(
             steps=[
                 ("scaler", StandardScaler()),
-                ("selector", SelectKBest(score_func=mutual_info_classif, k=12)),
+                ("selector", SelectKBest(score_func=MUTUAL_INFO_FIXED, k=12)),
                 (
                     "model",
                     MLPClassifier(
@@ -258,7 +260,7 @@ def build_models() -> dict[str, Pipeline]:
         "XGBClassifier": Pipeline(
             steps=[
                 ("scaler", StandardScaler()),
-                ("selector", SelectKBest(score_func=mutual_info_classif, k=12)),
+                ("selector", SelectKBest(score_func=MUTUAL_INFO_FIXED, k=12)),
                 (
                     "model",
                     XGBClassifier(

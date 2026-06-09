@@ -14,17 +14,17 @@
       "recall_macro": 0.8106666666666666
     },
     {
-      "modelo": "MLPClassifier",
-      "acuracia": 0.8053333333333333,
-      "f1_macro": 0.8043686714534982,
-      "precisao_macro": 0.8044999612657396,
-      "recall_macro": 0.8053333333333333
-    },
-    {
       "modelo": "XGBClassifier",
       "acuracia": 0.7946666666666666,
       "f1_macro": 0.7937697217441193,
       "precisao_macro": 0.7933760157596651,
+      "recall_macro": 0.7946666666666666
+    },
+    {
+      "modelo": "MLPClassifier",
+      "acuracia": 0.7946666666666666,
+      "f1_macro": 0.7920690848331841,
+      "precisao_macro": 0.794948321224937,
       "recall_macro": 0.7946666666666666
     }
   ],

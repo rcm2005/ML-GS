@@ -112,9 +112,9 @@ outputs/metricas.json
 
 | Modelo | Acuracia | F1-macro | Precisao macro | Recall macro |
 |---|---:|---:|---:|---:|
-| RandomForest | 0.819 | 0.818 | 0.818 | 0.819 |
-| XGBClassifier | 0.811 | 0.811 | 0.812 | 0.811 |
-| MLPClassifier | 0.805 | 0.804 | 0.804 | 0.805 |
+| RandomForest | 0.811 | 0.809 | 0.809 | 0.811 |
+| XGBClassifier | 0.795 | 0.794 | 0.793 | 0.795 |
+| MLPClassifier | 0.795 | 0.792 | 0.795 | 0.795 |
 
 Melhor modelo: **RandomForest**.
 
@@ -189,10 +189,24 @@ $env:GRADIO_SHARE="1"; python app.py
 
 ---
 
-## Links de Entrega
+## Publicacao
 
-- Repositorio GitHub: **preencher apos publicar o repositorio**
-- Aplicacao em funcionamento: **preencher com o link do Gradio/Hugging Face Spaces**
+O projeto ja esta versionado localmente em Git na branch `main`.
+
+Para publicar no GitHub pela conta da equipe:
+
+```bash
+git remote add origin https://github.com/rcm2005/gs-economia-espacial.git
+git push -u origin main
+```
+
+Para disponibilizar a aplicacao, publique este projeto no Hugging Face Spaces ou execute o Gradio com link publico temporario:
+
+```powershell
+$env:GRADIO_SHARE="1"; python app.py
+```
+
+Na submissao final, entregar o link do repositorio publicado e o link publico gerado para a aplicacao.
 
 ---
 
