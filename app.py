@@ -4,7 +4,7 @@ Deploy Gradio - Classificador de Potencial da Economia Espacial.
 Uso local:
     python app.py
 
-Para criar um link publico temporario do Gradio:
+Para criar um link publico do Gradio:
     GRADIO_SHARE=1 python app.py
 """
 

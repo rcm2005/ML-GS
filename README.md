@@ -175,7 +175,7 @@ O Gradio abre localmente em:
 http://127.0.0.1:7860
 ```
 
-Gerar link publico temporario do Gradio:
+Gerar link publico do Gradio:
 
 ```bash
 GRADIO_SHARE=1 python app.py
@@ -200,13 +200,13 @@ git remote add origin https://github.com/rcm2005/gs-economia-espacial.git
 git push -u origin main
 ```
 
-Para disponibilizar a aplicacao, publique este projeto no Hugging Face Spaces ou execute o Gradio com link publico temporario:
+Para disponibilizar a aplicacao, publique este projeto no Hugging Face Spaces ou execute o Gradio com link publico:
 
 ```powershell
 $env:GRADIO_SHARE="1"; python app.py
 ```
 
-Na submissao final, entregar o link do repositorio publicado e o link publico gerado para a aplicacao.
+Use o URL do repositorio publicado e o URL exibido pelo Gradio ou Hugging Face Spaces como links de entrega.
 
 ---
 
